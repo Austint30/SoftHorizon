@@ -7,6 +7,8 @@
 
 Soften sudden cockpit movement in **Microsoft Flight Simulator 2024** on Windows. Fly on a monitor or in VR. The view follows your turns and banks while taking some of the shake out of turbulence.
 
+This solves a problem that I've had with MSFS for years, and basically any other flight simulator for that matter. It feels great up until you start hitting some turbulence or major wind gusts. The, your view starts getting jerked around. In real life, your head would've preserved its momentum and kept looking straight through the turbulence while the aircraft moved around you. This is especially much more immersive in VR as it better simulates you head's physics. Thanks to ChatGPT, I've been able to finally build a solution to this! I coded this entirely while flying in MSFS 2024 and used voice dictation to prompt ChatGPT. It's pretty fascinating what AI can do nowadays.
+
 **Microsoft Flight Simulator 2020** has not been tested with Soft Horizon. I can’t guarantee that it will work with that version.
 
 ![Side-by-side cockpit views. On the left the horizon rocks with each bump. On the right the horizon moves less and the cockpit shifts slightly.](docs/comparison.gif)
