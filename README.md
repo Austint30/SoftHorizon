@@ -2,10 +2,12 @@
 
 > **AI disclosure**  
 > Soft Horizon, including its code, user interface, and documentation, was generated using **ChatGPT**. This release candidate may contain errors.
+>
+> Austint30 made this while playing Microsoft Flight Simulator 2024, with ChatGPT coding in the background.
 
 Soften sudden cockpit movement in **Microsoft Flight Simulator 2024** on Windows. Fly on a monitor or in VR. The view follows your turns and banks while taking some of the shake out of turbulence.
 
-**Microsoft Flight Simulator 2020** has not been tested with Soft Horizon. I can�t guarantee that it will work with that version.
+**Microsoft Flight Simulator 2020** has not been tested with Soft Horizon. I can’t guarantee that it will work with that version.
 
 ![Side-by-side cockpit views. On the left the horizon rocks with each bump. On the right the horizon moves less and the cockpit shifts slightly.](docs/comparison.gif)
 
@@ -13,12 +15,14 @@ Soften sudden cockpit movement in **Microsoft Flight Simulator 2024** on Windows
 
 ## Start flying
 
-1. [Open the download page](https://github.com/Austint30/SoftHorizon/releases/tag/v0.7.0-rc.2) and select **SoftHorizon.exe** under **Assets**. Save it somewhere easy to find, like your Desktop.
+1. [Open the download page](https://github.com/Austint30/SoftHorizon/releases/tag/v0.8.0-rc.1) and select **SoftHorizon.exe** under **Assets**. Save it somewhere easy to find, like your Desktop.
 2. Double-click **SoftHorizon.exe**. It runs on its own. You can leave the simulator’s Community folder alone.
 3. Start a flight, sit in the pilot seat and unpause. Select **Turn on smoothing** or press **Ctrl + Alt + F12**.
 4. Minimize the app and fly. Press the same shortcut to turn smoothing off again.
 
 ![Soft Horizon ready for a flight with smoothing at 55% and small bumps at 75%](docs/start.png)
+
+The app follows your Windows color preference.
 
 ## Find Soft Horizon while flying
 
@@ -31,11 +35,11 @@ Double-click the icon to reopen the window. Right-click it to switch smoothing o
 
 ## Find a comfortable setting
 
-Start with **55% Smoothing** and **75% Small bumps**. Try one change at a time.
+Start with **55% Strength** and **75% Small bumps**. Try one change at a time.
 
 | What you notice | What to try |
 | --- | --- |
-| The cockpit moves too much around you | Lower **Smoothing** to 35%. |
+| The cockpit moves too much around you | Lower **Strength** to 35%. |
 | Small, quick bumps still shake the view | Raise **Small bumps** to 90%. |
 | Quick vibrations feel worse | Lower **Small bumps** to 35% or try 0%. |
 
@@ -47,7 +51,7 @@ Select **Change**, then press your new keys together. Try **Ctrl + Shift + F9** 
 
 ### Adjust just one direction
 
-Open **Fine tuning**. For example, if banking feels too strong, set **Roll** to **70%**. Leave **Pitch** and **Yaw** at **100%** to keep their usual feel. Select **Done** to return, or **Reset** to restore the fine-tuning defaults.
+Open **Fine tuning**. For example, if banking feels too strong, set **Roll** to **70%**. Leave **Pitch** and **Yaw** at **100%** to keep their usual feel. Select **Done** to return, or **Reset fine tuning** to restore the fine-tuning defaults.
 
 ![Example showing roll reduced to 70% while pitch and yaw stay at 100%](docs/tuning.png)
 

@@ -1,26 +1,26 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
-    <TargetFramework>net10.0-windows</TargetFramework>
-    <UseWindowsForms>true</UseWindowsForms>
+    <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <RuntimeIdentifier>win-x64</RuntimeIdentifier>
-    <SelfContained>true</SelfContained>
-    <PublishSingleFile>true</PublishSingleFile>
-    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
-    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
-    <DebugType>none</DebugType>
-    <Version>0.7.0-rc.2</Version>
-    <Company>Austint30</Company>
+    <PublishAot>true</PublishAot>
+    <OptimizationPreference>Size</OptimizationPreference>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Version>0.8.0-rc.1</Version>
+    <ApplicationManifest>Native/app.manifest</ApplicationManifest>
     <ApplicationIcon>Horizon.ico</ApplicationIcon>
-    <Product>Soft Horizon</Product>
-    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
   </PropertyGroup>
   <ItemGroup>
-    <None Update="SimConnect.dll" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Always" />
+    <Compile Remove="Controls.cs;PanelWindow.cs;Tray.cs"/>
+    <EmbeddedResource Include="SimConnect.dll" LogicalName="SimConnect.dll" />
+    <EmbeddedResource Include="obj/msvcp140.dll" LogicalName="msvcp140.dll" />
+    <EmbeddedResource Include="obj/vcruntime140.dll" LogicalName="vcruntime140.dll" />
+    <EmbeddedResource Include="obj/vcruntime140_1.dll" LogicalName="vcruntime140_1.dll" />
+    <DirectPInvoke Include="HorizonUI"/>
+    <NativeLibrary Include="obj\HorizonUI.lib"/>
+    <NativeLibrary Include="user32.lib;gdi32.lib;comctl32.lib;uxtheme.lib;runtimeobject.lib;gdiplus.lib;shell32.lib;advapi32.lib;dwmapi.lib"/>
   </ItemGroup>
-  <Target Name="RequireSimConnect" BeforeTargets="PrepareForBuild" Condition="!Exists('SimConnect.dll')">
-    <Error Text="Copy the MSFS 2024 SDK native x64 SimConnect.dll into the project folder." />
-  </Target>
 </Project>
 
