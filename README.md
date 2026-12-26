@@ -11,14 +11,21 @@ Soften sudden cockpit movement in **Microsoft Flight Simulator 2024** on Windows
 
 ## Start flying
 
-1. [Open the download page](https://github.com/Austint30/SoftHorizon/releases/tag/v0.7.0-rc.1) and select **SoftHorizon.exe** under **Assets**. Save it somewhere easy to find, like your Desktop.
+1. [Open the download page](https://github.com/Austint30/SoftHorizon/releases/tag/v0.7.0-rc.2) and select **SoftHorizon.exe** under **Assets**. Save it somewhere easy to find, like your Desktop.
 2. Double-click **SoftHorizon.exe**. It runs on its own. You can leave the simulator’s Community folder alone.
 3. Start a flight, sit in the pilot seat and unpause. Select **Turn on smoothing** or press **Ctrl + Alt + F12**.
 4. Minimize the app and fly. Press the same shortcut to turn smoothing off again.
 
 ![Soft Horizon ready for a flight with smoothing at 55% and small bumps at 75%](docs/start.png)
 
-Open Soft Horizon each time you fly. It remembers your settings and starts with smoothing off. Close the app to give the simulator full camera control.
+## Find Soft Horizon while flying
+
+By default, clicking **X** or minimizing keeps Soft Horizon running in the Windows system tray. Your shortcut still works. Look beside the clock or click the little arrow to show hidden icons. A green dot means smoothing is active.
+
+Double-click the icon to reopen the window. Right-click it to switch smoothing on or off, change these options, or choose **Exit Soft Horizon** to quit and return camera control to the simulator.
+
+- **Minimize to tray** is on by default. Uncheck it if you prefer **X** to quit.
+- **Start with Windows** is optional. Save the app where you plan to keep it before turning this on. Smoothing always starts off.
 
 ## Find a comfortable setting
 
@@ -46,4 +53,4 @@ Open **Fine tuning**. For example, if banking feels too strong, set **Roll** to 
 
 Turn smoothing off, return to the pilot seat and turn it on again. After pausing, give the camera a moment to settle. Close other camera apps if the camera stays busy. In VR, turn smoothing off if the movement feels uncomfortable.
 
-To remove Soft Horizon, close it and delete the downloaded file.
+To remove Soft Horizon, uncheck **Start with Windows**, choose **Exit Soft Horizon** from the tray and delete the downloaded file.

@@ -4,8 +4,9 @@ class Surface:Form {
     protected static readonly Color Ink=Color.FromArgb(19,42,64),Muted=Color.FromArgb(68,93,114),
         Accent=Color.FromArgb(0,99,157),Paper=Color.FromArgb(244,248,251);
     protected Surface(string title,int w,int h){
+        SuspendLayout();
         Icon=Icon.ExtractAssociatedIcon(Application.ExecutablePath);Text=title;Font=new("Segoe UI",10);BackColor=Paper;ForeColor=Ink;
-        AutoScaleMode=AutoScaleMode.Dpi;AutoScaleDimensions=new(96,96);
+        AutoScaleDimensions=new(96,96);AutoScaleMode=AutoScaleMode.Dpi;
         ClientSize=new(w,h);FormBorderStyle=FormBorderStyle.FixedSingle;MaximizeBox=false;
         StartPosition=FormStartPosition.CenterParent;DoubleBuffered=true;
     }
@@ -48,6 +49,7 @@ sealed class ShortcutPicker:Surface {
         reset.Click+=(_,_)=>TryBind(Keys.Control|Keys.Alt|Keys.F12);
         var cancel=ActionButton("Cancel",296,134,110);
         cancel.Click+=(_,_)=>Close();
+        ResumeLayout(true);
     }
     void TryBind(Keys k){
         if(!Allowed(k))return;
@@ -81,6 +83,7 @@ sealed class Tuning:Surface {
         swap.CheckedChanged+=(_,_)=>{p.Swap=swap.Checked;update();};Controls.Add(swap);
         ActionButton("Reset",26,450,184).Click+=(_,_)=>{foreach(var r in reset)r();response.Value=220;swap.Checked=false;};
         var done=ActionButton("Done",304,450,122,36,true);done.Click+=(_,_)=>Close();CancelButton=done;
+        ResumeLayout(true);
     }
 }
 

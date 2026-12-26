@@ -6,6 +6,7 @@ sealed class Preferences {
     public int Response {get;set;}=220;
     public int[] Axis {get;set;}=[100,100,100];
     public bool[] Flip {get;set;}=[false,false,false];
+    public bool Tray {get;set;}=true;
     public bool Swap {get;set;}
     public Keys Shortcut {get;set;}=Keys.Control|Keys.Alt|Keys.F12;
     static readonly string Folder=Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"SoftHorizon");
