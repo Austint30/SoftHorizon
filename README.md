@@ -1,5 +1,8 @@
 # Soft Horizon
 
+> **AI disclosure**  
+> Soft Horizon, including its code, user interface, and documentation, was generated using **ChatGPT**. This release candidate may contain errors.
+
 Soften sudden cockpit movement in **Microsoft Flight Simulator 2024** on Windows. Fly on a monitor or in VR. The view follows your turns and banks while taking some of the shake out of turbulence.
 
 ## Start flying
