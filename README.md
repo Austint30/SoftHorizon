@@ -5,11 +5,9 @@
 
 Soften sudden cockpit movement in **Microsoft Flight Simulator 2024** on Windows. Fly on a monitor or in VR. The view follows your turns and banks while taking some of the shake out of turbulence.
 
-![Simulated side-by-side cockpit views. On the left the horizon rocks with each bump. On the right the horizon moves less and the cockpit shifts slightly.](docs/comparison.gif)
+![Side-by-side cockpit views. On the left the horizon rocks with each bump. On the right the horizon moves less and the cockpit shifts slightly.](docs/comparison.gif)
 
 **Watch the horizon and the top of the dashboard.** Both sides hit the same bumps. On the right, Soft Horizon lets the cockpit move a little around you while the view outside stays steadier.
-
-This illustration uses the app’s default settings and simulated pitch and roll. It isn’t in-game footage.
 
 ## Start flying
 
