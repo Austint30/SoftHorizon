@@ -1,7 +1,7 @@
 # Soft Horizon
 
 > **AI disclosure**  
-> Soft Horizon, including its code, user interface, and documentation, was generated using **ChatGPT**. This release candidate may contain errors.
+> Soft Horizon, including its code, user interface, and documentation, was generated using **ChatGPT**.
 >
 > Austint30 made this while playing Microsoft Flight Simulator 2024, with ChatGPT coding in the background.
 
@@ -15,7 +15,7 @@ Soften sudden cockpit movement in **Microsoft Flight Simulator 2024** on Windows
 
 ## Start flying
 
-1. [Open the download page](https://github.com/Austint30/SoftHorizon/releases/tag/v0.8.0-rc.1) and select **SoftHorizon.exe** under **Assets**. Save it somewhere easy to find, like your Desktop.
+1. [Open the download page](https://github.com/Austint30/SoftHorizon/releases/tag/v0.1) and select **SoftHorizon.exe** under **Assets**. Save it somewhere easy to find, like your Desktop.
 2. Double-click **SoftHorizon.exe**. It runs on its own. You can leave the simulator’s Community folder alone.
 3. Start a flight, sit in the pilot seat and unpause. Select **Turn on smoothing** or press **Ctrl + Alt + F12**.
 4. Minimize the app and fly. Press the same shortcut to turn smoothing off again.
