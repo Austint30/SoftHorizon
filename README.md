@@ -1,0 +1,42 @@
+# Soft Horizon
+
+Soften sudden cockpit movement in **Microsoft Flight Simulator 2024** on Windows. Fly on a monitor or in VR. The view follows your turns and banks while taking some of the shake out of turbulence.
+
+## Start flying
+
+1. [Open the download page](https://github.com/Austint30/SoftHorizon/releases/tag/v0.7.0-rc.1) and select **SoftHorizon.exe** under **Assets**. Save it somewhere easy to find, like your Desktop.
+2. Double-click **SoftHorizon.exe**. It runs on its own. You can leave the simulator’s Community folder alone.
+3. Start a flight, sit in the pilot seat and unpause. Select **Turn on smoothing** or press **Ctrl + Alt + F12**.
+4. Minimize the app and fly. Press the same shortcut to turn smoothing off again.
+
+![Soft Horizon ready for a flight with smoothing at 55% and small bumps at 75%](docs/start.png)
+
+Open Soft Horizon each time you fly. It remembers your settings and starts with smoothing off. Close the app to give the simulator full camera control.
+
+## Find a comfortable setting
+
+Start with **55% Smoothing** and **75% Small bumps**. Try one change at a time.
+
+| What you notice | What to try |
+| --- | --- |
+| The cockpit moves too much around you | Lower **Smoothing** to 35%. |
+| Small, quick bumps still shake the view | Raise **Small bumps** to 90%. |
+| Quick vibrations feel worse | Lower **Small bumps** to 35% or try 0%. |
+
+### Change the shortcut
+
+Select **Change**, then press your new keys together. Try **Ctrl + Shift + F9** if those keys are free. Choose a combination you don’t use for another flight control. It works while the app is minimized. Press **Esc** to cancel.
+
+![Shortcut window showing how to record keys or restore the default](docs/shortcut.png)
+
+### Adjust just one direction
+
+Open **Fine tuning**. For example, if banking feels too strong, set **Roll** to **70%**. Leave **Pitch** and **Yaw** at **100%** to keep their usual feel. Select **Done** to return, or **Reset** to restore the fine-tuning defaults.
+
+![Example showing roll reduced to 70% while pitch and yaw stay at 100%](docs/tuning.png)
+
+## If the view looks wrong
+
+Turn smoothing off, return to the pilot seat and turn it on again. After pausing, give the camera a moment to settle. Close other camera apps if the camera stays busy. In VR, turn smoothing off if the movement feels uncomfortable.
+
+To remove Soft Horizon, close it and delete the downloaded file.
